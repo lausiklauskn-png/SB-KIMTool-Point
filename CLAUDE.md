@@ -290,3 +290,9 @@ solange der Knopf steht (als App kommt es zurück). Die alte `#installieren`-Reg
 machte die Leiste 8 px höher. Gemessen 300–1600 px: Kopfleiste nirgends höher als auf main (einzige Ausnahme: Start/Werkzeuge
 bei 300–340 px +2 px), kein Querlauf; als App weg; Meldung lesbar; `getInstallabilityErrors` leer. Cache v24,
 `installieren.js?v=24`. `npm test` 144 bestanden (mit `fake-indexeddb`, sonst 2 nicht lauffähig). Am Tablet nicht gemessen.
+
+## Komplett-Knoten neu gespiegelt (2026-12-22, Sage #1211)
+
+`web/tools/mycelknoten.html` kommt aus Sage `929c34a7` (Modul 04 mit Masken-Sperre). Einzige Abweichung vom Original bleibt
+`dbSuffix: "toolpoint"` statt `"blp"`; `sha256` in `werkzeugkiste.json` ist die der lokalen Datei, nicht die von Sage (`eb5ebbe2…48c5`).
+

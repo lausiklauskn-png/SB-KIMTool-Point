@@ -48,7 +48,7 @@ verändert (per `sha256` gegenprüfbar). Geholt 2026-06-20 aus Sage `docs/observ
 - **Aktiviert durch:** Erstkontakt / Andocken eines neuen Knotens.
 
 #### Komplett-Knoten  ✅ (browser-tauglich · extern, von Sage gepflegt)
-- Datei: `web/tools/mycelknoten.html` · sha256 `297b7638…a7a4d5`
+- Datei: `web/tools/mycelknoten.html` · sha256 `9423463f…cbf9a5`
 - **Was:** Bündelt die echten, unveränderten Sage-Module 01/02/03/04/05/07/15/16/17 in einer
   Datei, inkl. Live-Lampen-Widget (LEBT / VERKEHR / FREMD / SIEGEL).
 - **Nutzen:** Referenz-Knoten zum Anschauen und Andocken — zeigt die echten Module live.
